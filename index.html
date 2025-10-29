@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programa del Curso: Python + Git/GitHub + Postman + N8N</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+        
+        .header-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+            font-size: 0.95em;
+        }
+        
+        .header-info div {
+            background: rgba(255,255,255,0.2);
+            padding: 8px 16px;
+            border-radius: 20px;
+        }
+        
+        .content {
+            padding: 40px 30px;
+        }
+        
+        .module {
+            margin-bottom: 40px;
+        }
+        
+        .module-title {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            font-size: 1.3em;
+            margin-bottom: 25px;
+        }
+        
+        .class {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        
+        .class h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+        
+        .class ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .class li {
+            padding: 5px 0 5px 25px;
+            position: relative;
+        }
+        
+        .class li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        .class code {
+            background: #e9ecef;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+        
+        .requirements {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 4px;
+        }
+        
+        .requirements h2 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+        
+        .requirements p {
+            color: #856404;
+            font-size: 1.1em;
+            font-weight: 600;
+        }
+        
+        .footer {
+            background: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            font-size: 1.2em;
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .header h1 {
+                font-size: 1.5em;
+            }
+            
+            .content {
+                padding: 20px 15px;
+            }
+            
+            .header-info {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🐍 Programa del Curso: Python + Git/GitHub + Postman + N8N</h1>
+            <div class="header-info">
+                <div>⏱️ Duración: 12 clases (3 meses)</div>
+                <div>📅 Lunes 20:00 hs (Argentina)</div>
+                <div>📊 Nivel: Principiantes</div>
+            </div>
+        </div>
+        
+        <div class="content">
+            <!-- MÓDULO 1: PYTHON -->
+            <div class="module">
+                <div class="module-title">📚 MÓDULO 1: FUNDAMENTOS DE PYTHON (Clases 1-8)</div>
+                
+                <div class="class">
+                    <h3>Clase 1: Primeros Pasos con Python</h3>
+                    <ul>
+                        <li>¿Qué es Python y para qué sirve?</li>
+                        <li>Instalación de Python y configuración del entorno</li>
+                        <li>El intérprete interactivo (IDLE/shell)</li>
+                        <li>Tu primer programa: <code>print("Hola Mundo")</code></li>
+                        <li>Variables y asignación</li>
+                        <li>Tipos de datos básicos: int, float, str, bool</li>
+                        <li>Comentarios en el código</li>
+                    </ul>
+                </div>
+                
+                <div class="class">
+                    <h3>Clase 2: Strings y Operadores</h3>
+                    <ul>
+                        <li>Trabajando con strings (cadenas de texto)</li>
+                        <li>Concatenación y repetición</li>
+                        <li>Métodos de strings: upper(), lower(), strip(), split(), join()</li>
+                        <li>Indexing y slicing (acceso a caracteres)</li>
+                        <li>F-strings para formateo</li>
+                        <li>Operadores aritméticos (+, -, *, /, //, %, **)</li>
+                        <li>Funciones útiles: len(), abs(), round(), min(), max()</li>
+                    </ul>
+                </div>
+                
+                <div class="class">
+                    <h3>Clase 3: Condicionales y Lógica</h3>
+                    <ul>
+                        <li>Operadores de comparación (==, !=, <, >, <=, >=)</li>
+                        <li>Estructura if, elif, else</li>
+                        <li>Indentación en Python (¡importante!)</li>
+                        <li>Operadores lógicos: and, or, not</li>
+                        <li>Valores truthy y falsy</li>
+                        <li>Operador <code>in</code> para verificar membresía</li>
+                    </ul>
+                </div>
+                
+                <div class="class">
+                    <h3>Clase 4: Loops (Bucles)</h3>
+                    <ul>
+                        <li>Bucle for con range()</li>
+                        <li>Iterando sobre strings y colecciones</li>
+                        <li>Bucle while</li>
+                        <li>break y continue</li>
+                        <li>enumerate() para obtener índice y valor</li>
+                    </ul>
+                </div>
+                
+                <div class="class">
+                    <h3>Clase 5: Funciones</h3>
+                    <ul>
+                        <li>Definir funciones con def</li>
+                        <li>Parámetros y argumentos</li>
+                        <li>Valores de retorno (return)</li>
+                        <li>Parámetros por defecto</li>
+                        <li>Scope (alcance) de variables</li>
+                        <li>Funciones lambda (básico)</li>
+                    </ul>
+                </div>
+                
+                <div class="class">
+                    <h3>Clase 6: Listas y Tuplas</h3>
+                    <ul>
+                        <li>Crear y manipular listas</li>
+                        <li>Métodos de listas: append(), insert(), remove(), pop(), extend()</li>
+                        <li>Indexing, slicing y operador in</li>
+                        <li>List comprehensions (comprensiones de listas)</li>
+                        <li>Tuplas: inmutabilidad y cuándo usarlas</li>
+                        <li>Unpacking (desempaquetado)</li>
+                    </ul>
+                </div>
+                
+                <div class="class">
+                    <h3>Clase 7: Diccionarios y Sets</h3>
+                    <ul>
+                        <li>Crear diccionarios (dict)</li>
+                        <li>Acceder, agregar y modificar elementos</li>
+                        <li>Métodos: keys(), values(), items(), get(), pop()</li>
+                        <li>Iterar sobre diccionarios</li>
+                        <li>Sets: operaciones de conjuntos (unión, intersección, diferencia)</li>
+                        <li>Dictionary comprehensions</li>
+                    </ul>
+                </div>
+                
+                <div class="class">
+                    <h3>Clase 8: Archivos, Excepciones y Módulos</h3>
+                    <ul>
+                        <li>Leer archivos con open() y context manager (with)</li>
+                        <li>Escribir en archivos (write, append)</li>
+                        <li>Manejo de excepciones: try, except, finally</li>
+                        <li>Excepciones comunes: ValueError, TypeError, FileNotFoundError</li>
+                        <li>Importar módulos: import, from...import</li>
+                        <li>Módulos útiles: math, random, datetime</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- MÓDULO 2: GIT -->
+            <div class="module">
+                <div class="module-title">🔧 MÓDULO 2: GIT Y GITHUB (Clases 9-10)</div>
+                
+                <div class="class">
+                    <h3>Clase 9: Git - Control de Versiones Local</h3>
+                    <ul>
+                        <li>¿Qué es Git y por qué es importante?</li>
+                        <li>Instalación y configuración inicial</li>
+                        <li><code>git config --global user.name</code></li>
+                        <li><code>git config --global user.email</code></li>
+                        <li>Inicializar un repositorio: <code>git init</code></li>
+                        <li>Área de trabajo, staging area y repositorio</li>
+                        <li>Comandos esenciales:</li>
+                        <li><code>git status</code> - ver estado</li>
+                        <li><code>git add</code> - agregar archivos al staging</li>
+                        <li><code>git commit -m "mensaje"</code> - confirmar cambios</li>
+                        <li><code>git log</code> - ver historial</li>
+                        <li><code>git diff</code> - ver diferencias</li>
+                        <li>.gitignore: qué archivos ignorar</li>
+                    </ul>
+                </div>
+                
+                <div class="class">
+                    <h3>Clase 10: GitHub - Colaboración y Repositorios Remotos</h3>
+                    <ul>
+                        <li>¿Qué es GitHub?</li>
+                        <li>Crear cuenta y configurar SSH (opcional)</li>
+                        <li>Crear un repositorio en GitHub</li>
+                        <li>Clonar repositorios: <code>git clone</code></li>
+                        <li>Conectar repo local con remoto</li>
+                        <li>Comandos de sincronización:</li>
+                        <li><code>git push</code> - subir cambios</li>
+                        <li><code>git pull</code> - descargar cambios</li>
+                        <li><code>git fetch</code> - obtener info sin fusionar</li>
+                        <li>Branches (ramas): crear, cambiar, fusionar</li>
+                        <li><code>git branch</code></li>
+                        <li><code>git checkout -b nueva-rama</code></li>
+                        <li><code>git merge</code></li>
+                        <li>README.md: documentar tu proyecto</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- MÓDULO 3: HERRAMIENTAS -->
+            <div class="module">
+                <div class="module-title">🚀 MÓDULO 3: HERRAMIENTAS COMPLEMENTARIAS (Clases 11-12)</div>
+                
+                <div class="class">
+                    <h3>Clase 11: Postman - Testing de APIs REST</h3>
+                    <ul>
+                        <li>¿Qué es una API REST?</li>
+                        <li>Conceptos: endpoints, métodos HTTP (GET, POST, PUT, DELETE)</li>
+                        <li>Instalar y explorar Postman</li>
+                        <li>Crear una colección de requests</li>
+                        <li>Hacer peticiones GET a APIs públicas (ejemplo: JSONPlaceholder)</li>
+                        <li>Interpretar responses: status codes, headers, body</li>
+                        <li>Hacer peticiones POST con body</li>
+                        <li>Variables y entornos en Postman</li>
+                    </ul>
+                </div>
+                
+                <div class="class">
+                    <h3>Clase 12: N8N - Automatización de Flujos de Trabajo</h3>
+                    <ul>
+                        <li>¿Qué es N8N y para qué sirve?</li>
+                        <li>Instalación local o uso en la nube</li>
+                        <li>Conceptos: nodos, workflows, triggers</li>
+                        <li>Crear tu primer workflow simple</li>
+                        <li>Conectar diferentes servicios</li>
+                        <li>Ejemplo práctico: automatización con APIs</li>
+                        <li>Integración con Python (opcional)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- REQUISITOS -->
+            <div class="requirements">
+                <h2>📋 Requisitos</h2>
+                <p>NO se requiere experiencia previa en programación</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            ¡Nos vemos el lunes 03/11/2025! 🎉
+        </div>
+    </div>
+</body>
+                          
+</html>
